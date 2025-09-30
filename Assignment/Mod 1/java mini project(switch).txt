@@ -1,0 +1,22 @@
+==============================
+       BANKING SYSTEM        
+==============================
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Exit
+Enter your choice: 1
+
+Your current balance is: $1000.0
+
+==============================
+       BANKING SYSTEM        
+==============================
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Exit
+Enter your choice: 2
+
+Enter deposit amount: $500
+Deposit successful! New balance: $1500.0
